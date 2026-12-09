@@ -1,0 +1,10 @@
+body {
+    margin: 0 auto;
+    padding: 5vw;
+    max-width: 800px;
+}
+
+.done {
+    text-decoration: line-through;
+    color: green;
+}
