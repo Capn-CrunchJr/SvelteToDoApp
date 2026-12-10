@@ -1,10 +1,87 @@
+:root {
+    --darkblue: #1E2A38;
+    --brown: #382F1E;
+    --bluishgray: #5F6A78;
+    --tan: #8D877B;
+    --skyblue: #8CA0B8;
+    --white: #FFFFFF;
+}
+
+h1,h2,h3,h4 {
+      font-family: "Fira Sans Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
 body {
     margin: 0 auto;
+    background-color: var(--brown);
+}
+
+main {
+    width: 60vw;
     padding: 5vw;
-    max-width: 800px;
+    margin: auto;
+    background-color: var(--skyblue);
+    height: 90vh;
+}
+
+
+
+nav {
+    background-color: var(--darkblue);
+    color: var(--white);
+    padding: 2vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+.block1 h1 {
+    font-size: 3rem;
+}
+
+.block1 h2 {
+ font-size: 1rem;
+}
+
+.block2 h3 {
+    font-size: 0.7rem;
 }
 
 .done {
     text-decoration: line-through;
     color: green;
+}
+
+main form input{
+    width: 35vw;
+    border-radius: 5px;
+}
+
+.addButton {
+    background-color: var(--darkblue);
+    color: #FFFFFF;
+    padding: 0.8vh;
+    border-radius: 8px;
+    border-width: 2px;
+    border-color: var(--bluishgray);
+    cursor: pointer;
+}
+
+.removeButton {
+    background-color: var(--darkblue);
+    color: red;
+    font-size: 0.7rem;
+    padding: 0.5vh 0.9vh 0.5vh 0.9vh;
+    border-radius: 5px;
+    margin-left: 0.5vw;
+    cursor: pointer;
+}
+
+.todo-List ul {
+    margin-top: 2vh;
+}
+
+.todo-List ul li {
+    margin-bottom: 1vh;
 }

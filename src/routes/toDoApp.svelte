@@ -30,7 +30,7 @@
 
 <form onsubmit={addItem}>
     <input type="text" name="todo-item" id="todo-item" bind:value={toDoItem}>
-    <button type="submit">Add Item</button>
+    <button type="submit" class="addButton">Add Item</button>
 </form>
 
 <div class="todo-List">
@@ -39,7 +39,7 @@
         <li>
             <input type="checkbox" bind:checked={item.done}>
             <span class:done={item.done}>{item.text}</span>
-            <button type="button" onclick={() => removeItem(index)}>x</button>
+            <button type="button" class="removeButton" onclick={() => removeItem(index)}>X</button>
         </li>
         {/each}
     </ul>
