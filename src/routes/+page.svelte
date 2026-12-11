@@ -22,3 +22,6 @@
 <ToDoApp />
 </main>
 
+<footer>
+    
+</footer>

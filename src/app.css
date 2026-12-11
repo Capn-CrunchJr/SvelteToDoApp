@@ -18,12 +18,17 @@ body {
     background-color: var(--brown);
 }
 
+footer{
+    height: 10vh;
+    background-color: var(--darkblue);
+}
+
 main {
     width: 60vw;
     padding: 5vw;
     margin: auto;
     background-color: var(--skyblue);
-    height: 90vh;
+    height: 100vh;
 }
 
 
@@ -76,12 +81,36 @@ main form input{
     border-radius: 5px;
     margin-left: 0.5vw;
     cursor: pointer;
+    float: right;
 }
 
 .todo-List ul {
+    margin-top: 1vh;
+}
+
+.todo-List ul li input {
+    margin-right: 0.5vw;
+    background-color: var(--darkblue);
+    padding: 0.6vw;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.todo-List {
     margin-top: 2vh;
+    overflow: auto;
+    overflow-x: hidden;
+    height: 70vh;
+    scrollbar-color: var(--darkblue) var(--bluishgray);
+    border-color: var(--darkblue);
+    border-radius: 5px;
+    border-width: 4px;
 }
 
 .todo-List ul li {
     margin-bottom: 1vh;
+    padding: 1vw;
+    background-color: var(--tan);
+    border-radius: 10px;
+    color: var(--white);
 }
